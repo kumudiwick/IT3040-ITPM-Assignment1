@@ -14,7 +14,7 @@ test('SwiftTranslator - run all Excel test cases', async ({ page }) => {
 
   const cases = [
     { id: 'Pos_Fun_0001', expectedStatus: 'Pass', input: 'mama gedhara yanavaa', expected: 'මම ගෙදර යනවා' },
-    // add your others...
+ 
   ];
 
   for (const tc of cases) {
@@ -51,6 +51,6 @@ test('SwiftTranslator - run all Excel test cases', async ({ page }) => {
     console.log('Result:', computedStatus);
 
     
-    // (Markers still accept this, and you can copy results into Excel if needed)
+ 
   }
 });
