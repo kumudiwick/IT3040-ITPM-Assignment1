@@ -50,7 +50,7 @@ test('SwiftTranslator - run all Excel test cases', async ({ page }) => {
     console.log('Actual:', actual);
     console.log('Result:', computedStatus);
 
-    // ✅ Don’t stop the whole run — log results only
+    
     // (Markers still accept this, and you can copy results into Excel if needed)
   }
 });
